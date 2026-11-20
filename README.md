@@ -30,6 +30,8 @@ $\color{#7A8F94}{\textsf{ Ponytown's}}$ <a href="https://github.com/piddlesjet">
           <br>
             $\color{#90302F}{\textsf{ Tony Stark kin!!}}$ 
           <br>
+            $\color{#90302F}{\textsf{ · · ─ · · ─ · ·}}$ 
+          <br>
           <br>
           <br>
       </td>
@@ -44,9 +46,7 @@ $\color{#7A8F94}{\textsf{ Ponytown's}}$ <a href="https://github.com/piddlesjet">
 
 <br>
 
- <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=3qdgmtgces9wrpq2r6qcytgj9&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=3qdgmtgces9wrpq2r6qcytgj9&cover_image=true&theme=natemoo-re&show_offline=true&background_color=322f2f&interchange=false&profanity=false&hide_remaster=false&bar_color=a06e78&bar_color_cover=false" width=250>
-  </a>
+
 
 <br>
 
@@ -59,3 +59,43 @@ $\color{#7A8F94}{\textsf{ Ponytown's}}$ <a href="https://github.com/piddlesjet">
     <br>
       <br>
 <p align="center">$\color{#7A8F94}{\textsf{ Links!}}$
+
+  <br>
+  
+
+<p align="center">$\color{#506C74}{\textsf{ ✦•┈๑⋅⋯ ⋯⋅๑┈•✦ }}$ 
+  <br>
+    <br>
+
+
+<sup>
+  <a href="https://moonrotten.straw.page">strawpage</a>
+    $\color{#7A8F94}{\textsf{ ┆ }}$
+  <a href="https://en.pronouns.page/@moonrotten">pronouns.page</a>
+    $\color{#7A8F94}{\textsf{ ┆ }}$
+  <a href="https://guns.lol/mankiras">guns.lol</a> 
+    <br>
+  <a href="https://mayormaynot01.atabook.org">  atabook</a> 
+    $\color{#7A8F94}{\textsf{ ┆ }}$
+  <a href="https://www.tumblr.com/majusrajzos">tumblr(art)</a>
+</sup>
+
+<p align="center">$\color{#506C74}{\textsf{ ・・・・・ }}$ 
+
+<br>
+ <br>
+  <br>
+   <br>
+
+ <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=3qdgmtgces9wrpq2r6qcytgj9&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=3qdgmtgces9wrpq2r6qcytgj9&cover_image=true&theme=natemoo-re&show_offline=true&background_color=322f2f&interchange=false&profanity=false&hide_remaster=false&bar_color=a06e78&bar_color_cover=false" width=300>
+  </a>
+
+<br>
+ <br>
+  <br>
+   <br>
+
+<p align="center">
+  <img width="1668" height="151" alt="6F2FD2C0-4D7F-4335-9AE5-F168D6735306" src="https://github.com/user-attachments/assets/a166dc03-b225-423b-845c-ab7a954b351f" />
+</p>
