@@ -17,7 +17,6 @@ $\color{#7A8F94}{\textsf{ Ponytown's}}$ <a href="https://github.com/piddlesjet">
 <div style="text-align: center;" align="center">
   <table>
     <br>
-    <table style="width:100%">
     <tr>
       <td>
         <div align="center">
@@ -52,3 +51,11 @@ $\color{#7A8F94}{\textsf{ Ponytown's}}$ <a href="https://github.com/piddlesjet">
 <br>
 
 <img src="https://ajajajuh.carrd.co/assets/images/image31.png?v=bfac8cac" width=300>
+
+<img align="left" src="https://ajajajuh.carrd.co/assets/images/image30.png?v=bfac8cac" width=400>
+
+<br>
+  <br>
+    <br>
+      <br>
+<p align="center">$\color{#7A8F94}{\textsf{ Links!}}$
