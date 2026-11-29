@@ -99,3 +99,6 @@ $\color{#7A8F94}{\textsf{ Ponytown's}}$ <a href="https://github.com/piddlesjet">
 <p align="center">
   <img width="1668" height="151" alt="6F2FD2C0-4D7F-4335-9AE5-F168D6735306" src="https://github.com/user-attachments/assets/a166dc03-b225-423b-845c-ab7a954b351f" />
 </p>
+
+<img src="https://i.imgur.com/bDNXKWz.gif">
+<img src="https://i.imgur.com/bDNXKWz.gif" width="150" height="20">
