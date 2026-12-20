@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="1668" height="151" alt="3A9C01F1-85C6-4F7A-9E30-E1763C59664B" src="https://github.com/user-attachments/assets/efb7cd99-669b-428b-8d81-558aa25f4dea" />
+  <img width="1668" height="151" src="https://i.imgur.com/qc6Asxb.png">
 </p>
 
 <br>
@@ -10,8 +10,14 @@
 <p align="center">$\color{#506C74}{\textsf{ ꉂ(˵˃ ᗜ ˂˵) }}$ 
 
 <p align="center">
-$\color{#7A8F94}{\textsf{ Ponytown's}}$ <a href="https://github.com/piddlesjet">Bucky Barnes and Tony Stark</a>
-
+$\color{#7A8F94}{\textsf{ Ponytown's}}$ 
+  <br>
+    <sup><a href="https://github.com/piddlesjet">Bucky Barnes and Tony Stark</a></sup>
+  <br>
+    <sup><a href="https://github.com/marvelous-pt">Bucky Barnes</a></sup>
+  <br>
+    <sup><a href="https://github.com/juminotown">Tony Stark</a></sup>
+  
 
 
 <div style="text-align: center;" align="center">
@@ -27,6 +33,8 @@ $\color{#7A8F94}{\textsf{ Ponytown's}}$ <a href="https://github.com/piddlesjet">
             $\color{#90302F}{\textsf{ May/Tony }}$ 
           <br>
             $\color{#90302F}{\textsf{ she/they | 16yo }}$
+          <br>
+             $\color{#90302F}{\textsf{ always w2i, c+h }}$
           <br>
             $\color{#90302F}{\textsf{ Tony Stark kin!!}}$ 
           <br>
@@ -57,7 +65,7 @@ $\color{#7A8F94}{\textsf{ Ponytown's}}$ <a href="https://github.com/piddlesjet">
 <br>
   <br>
     <br>
-      <br>
+    
 <p align="center">$\color{#7A8F94}{\textsf{ Links!}}$
 
   <br>
@@ -97,8 +105,5 @@ $\color{#7A8F94}{\textsf{ Ponytown's}}$ <a href="https://github.com/piddlesjet">
    <br>
 
 <p align="center">
-  <img width="1668" height="151" alt="6F2FD2C0-4D7F-4335-9AE5-F168D6735306" src="https://github.com/user-attachments/assets/a166dc03-b225-423b-845c-ab7a954b351f" />
+  <img width="1668" height="151" src="https://i.imgur.com/ZeN6zJf.png" />
 </p>
-
-<img src="https://i.imgur.com/bDNXKWz.gif">
-<img src="https://i.imgur.com/bDNXKWz.gif" width="150" height="20">
