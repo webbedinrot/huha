@@ -61,11 +61,20 @@
 
 
 <img align="left" src="https://ajajajuh.carrd.co/assets/images/image40.png?v=2bda290b" width=400>
+
  
 
 <p align="center">$\color{#AD1A0B}{\textsf{ made by ⦮ ⦯꠹}}$ 
   <br>
     <sup><a href="https://github.com/webbedinrot"> webbedinrot </a></sup>
+
+
+<p align="right">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31m7y6sazvahtog4pbfvwf4onwye&cover_image=false&theme=default&show_offline=false&background_color=6b0005&interchange=true&profanity=false&hide_remaster=false&bar_color=e06c00">
+  </a>
+</p>
+  
 
 <p align="center">
   <img width="1400" src="https://i.imgur.com/ruI71pv.png" />
